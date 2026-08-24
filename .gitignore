@@ -1,0 +1,33 @@
+# RStudio / R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.RData
+
+# R session dumps and fitted-model cache (multi-GB; over GitHub's 100MB limit)
+R/sessions/
+R/cache/
+*.rds
+
+# renv local library / staging (lockfile and activate.R stay tracked)
+**/renv/library/
+**/renv/local/
+**/renv/cellar/
+**/renv/lock/
+**/renv/python/
+**/renv/sandbox/
+**/renv/staging/
+
+# Python
+Python/env/
+__pycache__/
+*.py[cod]
+*.so
+.env
+*.sqlite3
+*.sqlite
+
+# OS / archive junk
+.DS_Store
+__MACOSX/
